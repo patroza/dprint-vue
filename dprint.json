@@ -10,6 +10,7 @@
   "malva": {
   },
   "markup": {
+    "scriptIndent": true
   },
   "yaml": {
   },

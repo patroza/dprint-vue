@@ -15,6 +15,10 @@
   "devDependencies": {
     "@ben_12/eslint-plugin-dprint": "^1.7.4",
     "@dprint/typescript": "^0.95.11",
+    "@eslint/js": "^9.34.0",
+    "@typescript-eslint/eslint-plugin": "~8.39.0",
+    "@typescript-eslint/parser": "~8.39.0",
+    "@typescript-eslint/scope-manager": "~8.39.0",
     "@vue/eslint-config-typescript": "^14.6.0",
     "dprint": "^0.50.1",
     "dprint-plugin-malva": "^0.14.2",
@@ -22,9 +26,8 @@
     "eslint": "^9.32.0",
     "eslint-import-resolver-typescript": "^4.4.4",
     "eslint-plugin-vue": "^10.4.0",
-    "@typescript-eslint/eslint-plugin": "~8.39.0",
-    "@typescript-eslint/parser": "~8.39.0",
-    "@typescript-eslint/scope-manager": "~8.39.0",
-    "typescript": "~5.9.2"
+    "globals": "^16.3.0",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.42.0"
   }
 }

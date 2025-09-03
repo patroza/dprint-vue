@@ -5,6 +5,6 @@
 </template>
 <script lang="ts" setup>
 console.log(1,2,3,)
-  const someFn = ( ) => {
+const someFn = ( ) => {
     console.log(4,5,6,)  }
 </script>
